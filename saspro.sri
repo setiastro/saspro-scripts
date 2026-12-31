@@ -1,0 +1,33 @@
+{
+  "sri": 1,
+  "name": "SetiAstro Scripts",
+  "author": "Franklin Marek",
+  "homepage": "https://www.setiastro.com",
+  "description": "Scripts for SetiAstro Suite Pro by its author.",
+  "packages": [
+    {
+      "id": "setiastro.roman-space-telescope-data",
+      "name": "Roman Space Telescope Data",
+      "version": "1.0",
+      "date": "2026-12-31",
+      "description": "Finds Nancy Grace Roman Space Telescope images in the MAST archive by object name, coordinates or program, downloads the image files you pick and opens them. It can also average the visits of each filter and save each average as a plate-solved 32-bit FITS.",
+      "notes": "First version in the script repository.",
+      "scripts": [
+        "roman_space_telescope_data.py"
+      ],
+      "requires": [
+        "PyQt6",
+        "asdf",
+        "astropy",
+        "astroquery",
+        "cv2",
+        "numpy",
+        "requests"
+      ],
+      "min_saspro": "2.3.9",
+      "file": "setiastro.roman-space-telescope-data-1.0.zip",
+      "sha256": "51b27a2ad14ea247766f19438349ca3e8a8db981eceda3d3d107328c1f847206",
+      "size": 17251
+    }
+  ]
+}
