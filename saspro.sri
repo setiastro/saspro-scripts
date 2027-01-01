@@ -25,6 +25,29 @@
       "file": "franklin-marek.roman-space-telescope-data-1.2.zip",
       "sha256": "0a7b8e7bc8cde949eeae529dcc2cf24611e81b503705bfe5f3f6d775e2956278",
       "size": 17290
+    },
+    {
+      "id": "setiastro.roman-space-telescope-data",
+      "name": "Roman Space Telescope Data",
+      "version": "1.2",
+      "date": "2027-01-01",
+      "notes": "version update and bug fixes",
+      "scripts": [
+        "roman_space_telescope_data.py"
+      ],
+      "min_saspro": "2.3.9",
+      "requires": [
+        "PyQt6",
+        "asdf",
+        "astropy",
+        "astroquery",
+        "cv2",
+        "numpy",
+        "requests"
+      ],
+      "file": "setiastro.roman-space-telescope-data-1.2.zip",
+      "sha256": "0a7b8e7bc8cde949eeae529dcc2cf24611e81b503705bfe5f3f6d775e2956278",
+      "size": 17290
     }
   ]
 }
