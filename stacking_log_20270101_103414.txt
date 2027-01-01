@@ -1,0 +1,856 @@
+# SASpro Stacking Log
+# Started: 2027-01-01T10:34:14.910771
+# Directory: C:/Users/wyrlyn/Desktop/tempstack
+
+[10:34:16] 📋 Log file opened: C:/Users/wyrlyn/Desktop/tempstack\stacking_log_20270101_103414.txt
+[10:34:16] 🔎 Reading headers of 42 calibrated frame(s) in the background…
+[10:34:16] 🔎 Read 3/42 calibrated frame headers…
+[10:34:16] 🔎 Read 6/42 calibrated frame headers…
+[10:34:16] 🔎 Read 9/42 calibrated frame headers…
+[10:34:16] 🔎 Read 12/42 calibrated frame headers…
+[10:34:16] 🔎 Read 15/42 calibrated frame headers…
+[10:34:16] 🔎 Read 18/42 calibrated frame headers…
+[10:34:16] 🔎 Read 21/42 calibrated frame headers…
+[10:34:16] 🔎 Read 24/42 calibrated frame headers…
+[10:34:16] 🔎 Read 27/42 calibrated frame headers…
+[10:34:16] 🔎 Read 30/42 calibrated frame headers…
+[10:34:16] 🔎 Read 33/42 calibrated frame headers…
+[10:34:16] 🔎 Read 36/42 calibrated frame headers…
+[10:34:16] 🔎 Read 39/42 calibrated frame headers…
+[10:34:16] 🔎 Read 42/42 calibrated frame headers…
+[10:34:16] 🎯 Auto-assigned targets to Sets: M 51. Review Set assignments & references in Image Integration.
+[10:35:19] 🧹 Doing a little tidying up...
+[10:35:19] 🔄 Image Registration Started...
+[10:35:19] ⤴ Astro - 240.0s (4096x3072) [G120]: 42 files
+[10:35:19] 🧭 Tree snapshot → groups: 1, leaves seen: 42, paths kept: 42
+[10:35:19] 📊 Found 42 total frames. Now measuring in parallel batches...
+[10:35:19] 💽 Estimated disk for this step: ~11.81 GB
+[10:35:19]      – Normalized frames (× 42, 32-bit): ~5.91 GB
+[10:35:19]      – Registered frames (× 42, 32-bit): ~5.91 GB
+[10:35:19] 💽 Free on target drive: 253.77 GB
+[10:35:19] 🧮 Binning summary → target=1×1 (range observed: x=[1..1], y=[1..1])
+[10:35:19] 📏 Phase: Measurements starting…
+[10:35:19] Worker preflight OK (numpy 2.2.6, scipy 1.16.3, numba 0.63.1).
+[10:35:19] 🌍 Measuring 42 frames across 16 processes (all cores)…
+[10:35:19] 📦 Measured 1/42 frames
+[10:35:20] 📦 Measured 10/42 frames
+[10:35:24] 📦 Measured 20/42 frames
+[10:35:25] 📦 Measured 30/42 frames
+[10:35:28] 📦 Measured 40/42 frames
+[10:35:28] 📦 Measured 42/42 frames
+[10:35:29] 💾 Measurement index saved (42 frame(s)) — a re-stack of this set will skip measuring.
+[10:35:29] ✅ All chunks complete! Measured 42 frames total.
+[10:35:29] 📏 Phase: Measurements complete.
+[10:35:29] 🧠 Selecting reference frame (weighted score: stars × roundness × dark background)…
+[10:35:29] ⚖️ Weighting mode: Balanced
+[10:35:29] 📌 Auto-selected reference: d509fd_M 51_240s120_Astro_20261216-040709710_4C_c.fit (score=399.0292)
+[10:35:29] 
+📊 **Frame Weights Debug Log (mode: Balanced):**
+📂 d509fd_M 51_240s120_Astro_20261216-034927058_4C_c.fit → StarCount=640, Ecc=0.3834, Bg=0.0018, FWHM~3.21, Sharp=1.028, SNR=1.025, ExpScale=1.000, Weight=372.1236  →  Normalized=1.2064
+📂 d509fd_M 51_240s120_Astro_20261216-035727056_4C_c.fit → StarCount=658, Ecc=0.3925, Bg=0.0018, FWHM~3.13, Sharp=1.054, SNR=1.042, ExpScale=1.000, Weight=386.5038  →  Normalized=1.2530
+📂 d509fd_M 51_240s120_Astro_20261216-033539480_4C_c.fit → StarCount=629, Ecc=0.3887, Bg=0.0019, FWHM~3.28, Sharp=1.007, SNR=1.025, ExpScale=1.000, Weight=355.1502  →  Normalized=1.1514
+📂 d509fd_M 51_240s120_Astro_20261216-032739476_4C_c.fit → StarCount=612, Ecc=0.4108, Bg=0.0020, FWHM~3.33, Sharp=0.991, SNR=1.005, ExpScale=1.000, Weight=326.8569  →  Normalized=1.0597
+📂 d509fd_M 51_240s120_Astro_20261216-030948859_4C_c.fit → StarCount=599, Ecc=0.4974, Bg=0.0019, FWHM~3.46, Sharp=0.954, SNR=1.002, ExpScale=1.000, Weight=263.2305  →  Normalized=0.8534
+📂 d509fd_M 51_240s120_Astro_20261216-040127058_4C_c.fit → StarCount=664, Ecc=0.3856, Bg=0.0018, FWHM~3.12, Sharp=1.057, SNR=1.045, ExpScale=1.000, Weight=395.9424  →  Normalized=1.2836
+📂 d509fd_M 51_240s120_Astro_20261216-041909706_4C_c.fit → StarCount=644, Ecc=0.3849, Bg=0.0020, FWHM~3.19, Sharp=1.035, SNR=1.032, ExpScale=1.000, Weight=374.9592  →  Normalized=1.2156
+📂 d509fd_M 51_240s120_Astro_20261216-033939485_4C_c.fit → StarCount=633, Ecc=0.4082, Bg=0.0020, FWHM~3.24, Sharp=1.018, SNR=1.023, ExpScale=1.000, Weight=348.3728  →  Normalized=1.1294
+📂 d509fd_M 51_240s120_Astro_20261216-033139476_4C_c.fit → StarCount=610, Ecc=0.4046, Bg=0.0020, FWHM~3.34, Sharp=0.988, SNR=1.017, ExpScale=1.000, Weight=327.7590  →  Normalized=1.0626
+📂 d509fd_M 51_240s120_Astro_20261216-030548865_4C_c.fit → StarCount=573, Ecc=0.6376, Bg=0.0019, FWHM~3.70, Sharp=0.893, SNR=0.999, ExpScale=1.000, Weight=169.9847  →  Normalized=0.5511
+📂 d509fd_M 51_240s120_Astro_20261216-031748891_4C_c.fit → StarCount=603, Ecc=0.4743, Bg=0.0019, FWHM~3.34, Sharp=0.988, SNR=0.999, ExpScale=1.000, Weight=287.0586  →  Normalized=0.9306
+📂 d509fd_M 51_240s120_Astro_20261216-040709710_4C_c.fit → StarCount=668, Ecc=0.3989, Bg=0.0018, FWHM~3.05, Sharp=1.083, SNR=1.034, ExpScale=1.000, Weight=399.0292  →  Normalized=1.2937
+📂 d509fd_M 51_240s120_Astro_20261216-041509700_4C_c.fit → StarCount=657, Ecc=0.3701, Bg=0.0019, FWHM~3.22, Sharp=1.026, SNR=1.038, ExpScale=1.000, Weight=388.9596  →  Normalized=1.2610
+📂 d509fd_M 51_240s120_Astro_20261216-035327052_4C_c.fit → StarCount=654, Ecc=0.3731, Bg=0.0017, FWHM~3.14, Sharp=1.051, SNR=1.036, ExpScale=1.000, Weight=396.5198  →  Normalized=1.2855
+📂 d509fd_M 51_240s120_Astro_20261216-041109698_4C_c.fit → StarCount=647, Ecc=0.3947, Bg=0.0017, FWHM~3.19, Sharp=1.036, SNR=1.035, ExpScale=1.000, Weight=373.2142  →  Normalized=1.2100
+📂 d509fd_M 51_240s120_Astro_20261216-031348870_4C_c.fit → StarCount=609, Ecc=0.4747, Bg=0.0019, FWHM~3.33, Sharp=0.992, SNR=1.001, ExpScale=1.000, Weight=290.7715  →  Normalized=0.9427
+📂 d509fd_M 51_240s120_Astro_20261216-042851194_4C_c.fit → StarCount=631, Ecc=0.4232, Bg=0.0020, FWHM~3.44, Sharp=0.960, SNR=1.035, ExpScale=1.000, Weight=319.5125  →  Normalized=1.0359
+📂 d509fd_M 51_240s120_Astro_20261216-043251201_4C_c.fit → StarCount=633, Ecc=0.4890, Bg=0.0020, FWHM~3.42, Sharp=0.965, SNR=1.032, ExpScale=1.000, Weight=284.9703  →  Normalized=0.9239
+📂 d509fd_M 51_240s120_Astro_20261216-042451191_4C_c.fit → StarCount=602, Ecc=0.5875, Bg=0.0019, FWHM~3.79, Sharp=0.871, SNR=1.033, ExpScale=1.000, Weight=198.1180  →  Normalized=0.6423
+📂 d509fd_M 51_240s120_Astro_20261216-053349663_5C_c.fit → StarCount=624, Ecc=0.4093, Bg=0.0022, FWHM~3.15, Sharp=1.047, SNR=0.883, ExpScale=1.000, Weight=351.5756  →  Normalized=1.1398
+📂 d509fd_M 51_240s120_Astro_20261216-043651210_4C_c.fit → StarCount=622, Ecc=0.4614, Bg=0.0019, FWHM~3.47, Sharp=0.952, SNR=1.030, ExpScale=1.000, Weight=292.0737  →  Normalized=0.9469
+📂 d509fd_M 51_240s120_Astro_20261216-052549650_5C_c.fit → StarCount=629, Ecc=0.4167, Bg=0.0021, FWHM~3.13, Sharp=1.054, SNR=0.897, ExpScale=1.000, Weight=352.5064  →  Normalized=1.1428
+📂 d509fd_M 51_240s120_Astro_20261216-052949654_5C_c.fit → StarCount=632, Ecc=0.4094, Bg=0.0022, FWHM~3.17, Sharp=1.041, SNR=0.899, ExpScale=1.000, Weight=353.9640  →  Normalized=1.1476
+📂 d509fd_M 51_240s120_Astro_20261216-050413722_5C_c.fit → StarCount=598, Ecc=0.4978, Bg=0.0020, FWHM~3.54, Sharp=0.933, SNR=0.940, ExpScale=1.000, Weight=256.0725  →  Normalized=0.8302
+📂 d509fd_M 51_240s120_Astro_20261216-045027103_4C_c.fit → StarCount=663, Ecc=0.3815, Bg=0.0019, FWHM~3.17, Sharp=1.042, SNR=1.031, ExpScale=1.000, Weight=391.4280  →  Normalized=1.2690
+📂 d509fd_M 51_240s120_Astro_20261216-051213717_5C_c.fit → StarCount=619, Ecc=0.4445, Bg=0.0022, FWHM~3.20, Sharp=1.032, SNR=0.917, ExpScale=1.000, Weight=323.4917  →  Normalized=1.0488
+📂 d509fd_M 51_240s120_Astro_20261216-051613721_5C_c.fit → StarCount=617, Ecc=0.4412, Bg=0.0022, FWHM~3.20, Sharp=1.031, SNR=0.913, ExpScale=1.000, Weight=323.5224  →  Normalized=1.0489
+📂 d509fd_M 51_240s120_Astro_20261216-050813714_5C_c.fit → StarCount=610, Ecc=0.4444, Bg=0.0022, FWHM~3.33, Sharp=0.993, SNR=0.923, ExpScale=1.000, Weight=306.5623  →  Normalized=0.9939
+📂 d509fd_M 51_240s120_Astro_20261216-044227113_4C_c.fit → StarCount=640, Ecc=0.3857, Bg=0.0020, FWHM~3.38, Sharp=0.978, SNR=1.023, ExpScale=1.000, Weight=351.2704  →  Normalized=1.1388
+📂 d509fd_M 51_240s120_Astro_20261216-044627099_4C_c.fit → StarCount=650, Ecc=0.3975, Bg=0.0019, FWHM~3.34, Sharp=0.987, SNR=1.027, ExpScale=1.000, Weight=354.4944  →  Normalized=1.1493
+📂 d509fd_M 51_240s120_Astro_20261216-052149641_5C_c.fit → StarCount=623, Ecc=0.4266, Bg=0.0022, FWHM~3.15, Sharp=1.048, SNR=0.892, ExpScale=1.000, Weight=340.9136  →  Normalized=1.1052
+📂 d509fd_M 51_240s120_Astro_20261216-053924775_5C_c.fit → StarCount=617, Ecc=0.4125, Bg=0.0025, FWHM~3.17, Sharp=1.042, SNR=0.881, ExpScale=1.000, Weight=342.1009  →  Normalized=1.1091
+📂 d509fd_M 51_240s120_Astro_20261216-054324760_5C_c.fit → StarCount=615, Ecc=0.4387, Bg=0.0022, FWHM~3.11, Sharp=1.061, SNR=0.883, ExpScale=1.000, Weight=333.5503  →  Normalized=1.0814
+📂 d509fd_M 51_240s120_Astro_20261216-054724764_5C_c.fit → StarCount=614, Ecc=0.4300, Bg=0.0023, FWHM~3.13, Sharp=1.055, SNR=0.875, ExpScale=1.000, Weight=335.0706  →  Normalized=1.0863
+📂 d509fd_M 51_240s120_Astro_20261216-055124773_5C_c.fit → StarCount=604, Ecc=0.4534, Bg=0.0021, FWHM~3.22, Sharp=1.025, SNR=0.869, ExpScale=1.000, Weight=308.3656  →  Normalized=0.9997
+📂 d509fd_M 51_240s120_Astro_20261216-055703724_5C_c.fit → StarCount=516, Ecc=0.6794, Bg=0.0022, FWHM~4.04, Sharp=0.817, SNR=0.863, ExpScale=1.000, Weight=123.0371  →  Normalized=0.3989
+📂 d509fd_M 51_240s120_Astro_20261216-060103731_5C_c.fit → StarCount=524, Ecc=0.4103, Bg=0.0023, FWHM~3.92, Sharp=0.842, SNR=0.855, ExpScale=1.000, Weight=236.5794  →  Normalized=0.7670
+📂 d509fd_M 51_240s120_Astro_20261216-060503732_5C_c.fit → StarCount=391, Ecc=0.6352, Bg=0.0022, FWHM~4.97, Sharp=0.665, SNR=0.828, ExpScale=1.000, Weight=86.3383  →  Normalized=0.2799
+📂 d509fd_M 51_240s120_Astro_20261216-062240253_5C_c.fit → StarCount=578, Ecc=0.4570, Bg=0.0024, FWHM~3.38, Sharp=0.977, SNR=0.814, ExpScale=1.000, Weight=278.0771  →  Normalized=0.9015
+📂 d509fd_M 51_240s120_Astro_20261216-061840254_5C_c.fit → StarCount=568, Ecc=0.4629, Bg=0.0024, FWHM~3.55, Sharp=0.931, SNR=0.817, ExpScale=1.000, Weight=257.4055  →  Normalized=0.8345
+📂 d509fd_M 51_240s120_Astro_20261216-060903737_5C_c.fit → StarCount=448, Ecc=0.4760, Bg=0.0023, FWHM~4.30, Sharp=0.768, SNR=0.826, ExpScale=1.000, Weight=163.6215  →  Normalized=0.5305
+📂 d509fd_M 51_240s120_Astro_20261216-061440261_5C_c.fit → StarCount=542, Ecc=0.4654, Bg=0.0025, FWHM~3.70, Sharp=0.892, SNR=0.820, ExpScale=1.000, Weight=233.8747  →  Normalized=0.7582
+[10:35:29] ⚖️ Frame weights computed: min=0.280, max=1.294, mean=1.000
+[10:35:29] 🔎 Sub analysis (Blink's rules, each sub against its filter and its night): 3 of 42 flagged. Flags only; nothing is removed or re-weighted by it.
+[10:35:29]    ⚠️ d509fd_M 51_240s120_Astro_20261216-055703724_5C_c.fit — tracking / guiding: eccentricity 0.70 vs 0.49, 5σ
+[10:35:29]    ⚠️ d509fd_M 51_240s120_Astro_20261216-060503732_5C_c.fit — out of focus: FWHM 7.2 vs 4.7 px, 9σ
+[10:35:29]    ⚠️ d509fd_M 51_240s120_Astro_20261216-060903737_5C_c.fit — out of focus: FWHM 6.2 vs 4.7 px, 5σ
+[10:35:29]    ℹ️ 2 more have a note (3–5σ from their night, or a satellite trail). Check Subs in Blink, or Review subs interactively, shows them.
+[10:35:29] 🚫 Rejected sub (score outlier): d509fd_M 51_240s120_Astro_20261216-055703724_5C_c.fit  (score 0.3989)
+[10:35:29] 🚫 Rejected sub (score outlier): d509fd_M 51_240s120_Astro_20261216-060503732_5C_c.fit  (score 0.2799)
+[10:35:29]    • [Astro]  rejected 2/42  threshold=0.4657  (median=1.0611, σ=0.1985)
+[10:35:29] 🚫 Sub rejection: 2 / 42 subs rejected across 1 filter group(s) (k = 3.00).
+[10:35:29] 📊 Reference (debayered) median: nan
+[10:35:35] ✅ Auto-accept measured reference is enabled; using the measured best frame.
+[10:35:35] 📊 Reference min=0.066496, normalized-median=0.003123
+[10:35:35] 📊 Reference per-channel medians: R=0.004059 G=0.004242 B=0.003418
+[10:35:35] 🎯 Filter 'Astro' detection threshold: 3σ
+[10:35:35] 📊 Filter 'Astro' target ← d509fd_M 51_240s120_Astro_20261216-040709710_4C_c.fit (score=399.0292): norm-median=0.003123, RGB=(0.0041,0.0042,0.0034)
+[10:35:35] 📐 Reference pixel scale: 1.452"/px
+[10:35:35] 🎯 Auto detecting threshold on reference
+[10:35:37] 🎯 Auto threshold: writing 3σ to settings (> 1000 stars).
+[10:35:37] 🧭 Reference PA: (unknown)   |   Pier side: (unknown)
+[10:35:37] ⏭️ Pixel-scale normalize skipped: single-group policy (no header reads).
+[10:35:37] 📏 Phase: Normalization starting…
+[10:35:37] ⏭️ 2 rejected sub(s) skipped: not normalized, registered or stacked.
+[10:35:37] 🧵 Normalizing with 5 worker threads (8 physical cores, RAM allows 5), 3 numba threads each
+[10:35:37] 🌀 Normalizing chunk 1/2 (20 frames)…
+[10:35:38] 🌍 Loading 20 images in parallel for normalization (up to 5 threads)…
+[10:35:38] 🪶 Virtual normalized frames: off (MFDeconv)
+[10:35:42] 🌀 Normalizing chunk 2/2 (20 frames)…
+[10:35:43] 🌍 Loading 20 images in parallel for normalization (up to 5 threads)…
+[10:35:48] ✅ Updated self.light_files to use debayered, normalized *_n.fit frames.
+[10:35:48] 📏 Phase: Normalization complete.
+[10:35:48] 📌 Reference for alignment: C:\Users\wyrlyn\Desktop\tempstack\Normalized_Images\7fdd72_d509fd_M 51_240s120_Astro_20261216-040709710_4C_c_n.fit
+[10:35:48] 📌 Reference for alignment (normalized if available): C:\Users\wyrlyn\Desktop\tempstack\Normalized_Images\7fdd72_d509fd_M 51_240s120_Astro_20261216-040709710_4C_c_n.fit
+[10:35:48] 📏 Phase: Star alignment starting…
+[10:35:48] 🎯 Per-filter detection thresholds: Astro=3σ
+[10:35:48] Alignment model = homography
+[10:35:48] ⏳ Refinement Pass 1/1…
+[10:35:48] 📐 Aligning stars… (0/80)
+[10:35:48] Worker count 16 -> 3 (gpu default).
+[10:35:48] Using 3 processes for stellar alignment (refine=affine).
+[10:36:03] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-035727056_4C_c_n.fit (refine=affine, final=homography): dx=-75.13, dy=29.05
+[10:36:03] 📐 Aligning stars… (1/80)
+[10:36:03] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-033539480_4C_c_n.fit (refine=affine, final=homography): dx=-25.14, dy=46.64
+[10:36:03] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-034927058_4C_c_n.fit (refine=affine, final=homography): dx=-74.43, dy=29.18
+[10:36:04] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-032739476_4C_c_n.fit (refine=affine, final=homography): dx=-24.97, dy=46.71
+[10:36:04] 📐 Aligning stars… (4/80)
+[10:36:04] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-040127058_4C_c_n.fit (refine=affine, final=homography): dx=-75.08, dy=29.61
+[10:36:04] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-030948859_4C_c_n.fit (refine=affine, final=homography): dx=-48.42, dy=32.91
+[10:36:05] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-041909706_4C_c_n.fit (refine=affine, final=homography): dx=1.66, dy=-0.27
+[10:36:05] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-033939485_4C_c_n.fit (refine=affine, final=homography): dx=-24.76, dy=47.05
+[10:36:05] 📐 Aligning stars… (8/80)
+[10:36:05] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-033139476_4C_c_n.fit (refine=affine, final=homography): dx=-24.78, dy=46.70
+[10:36:05] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-031748891_4C_c_n.fit (refine=affine, final=homography): dx=-48.39, dy=30.21
+[10:36:05] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-030548865_4C_c_n.fit (refine=affine, final=homography): dx=-51.82, dy=32.83
+[10:36:05] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-040709710_4C_c_n.fit (refine=affine, final=homography): dx=0.00, dy=-0.00
+[10:36:05] 📐 Aligning stars… (12/80)
+[10:36:06] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-041509700_4C_c_n.fit (refine=affine, final=homography): dx=1.78, dy=-1.03
+[10:36:06] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-035327052_4C_c_n.fit (refine=affine, final=homography): dx=-74.66, dy=28.64
+[10:36:06] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-041109698_4C_c_n.fit (refine=affine, final=homography): dx=1.01, dy=-0.17
+[10:36:07] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-031348870_4C_c_n.fit (refine=affine, final=homography): dx=-48.11, dy=32.64
+[10:36:07] 📐 Aligning stars… (16/80)
+[10:36:07] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-042851194_4C_c_n.fit (refine=affine, final=homography): dx=-44.02, dy=65.23
+[10:36:07] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-043251201_4C_c_n.fit (refine=affine, final=homography): dx=-43.95, dy=65.84
+[10:36:08] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-042451191_4C_c_n.fit (refine=affine, final=homography): dx=-44.37, dy=68.09
+[10:36:08] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-053349663_5C_c_n.fit (refine=affine, final=homography): dx=-67.69, dy=46.52
+[10:36:08] 📐 Aligning stars… (20/80)
+[10:36:08] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-043651210_4C_c_n.fit (refine=affine, final=homography): dx=-43.24, dy=65.16
+[10:36:09] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-052549650_5C_c_n.fit (refine=affine, final=homography): dx=-68.73, dy=47.07
+[10:36:09] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-052949654_5C_c_n.fit (refine=affine, final=homography): dx=-68.40, dy=46.63
+[10:36:09] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-050413722_5C_c_n.fit (refine=affine, final=homography): dx=2.67, dy=39.59
+[10:36:09] 📐 Aligning stars… (24/80)
+[10:36:10] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-045027103_4C_c_n.fit (refine=affine, final=homography): dx=-66.40, dy=-8.39
+[10:36:10] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-051213717_5C_c_n.fit (refine=affine, final=homography): dx=4.34, dy=38.53
+[10:36:10] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-051613721_5C_c_n.fit (refine=affine, final=homography): dx=5.03, dy=38.38
+[10:36:10] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-050813714_5C_c_n.fit (refine=affine, final=homography): dx=3.62, dy=38.90
+[10:36:10] 📐 Aligning stars… (28/80)
+[10:36:10] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-044627099_4C_c_n.fit (refine=affine, final=homography): dx=-65.52, dy=-9.06
+[10:36:10] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-044227113_4C_c_n.fit (refine=affine, final=homography): dx=-65.48, dy=-9.18
+[10:36:11] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-052149641_5C_c_n.fit (refine=affine, final=homography): dx=-68.72, dy=47.02
+[10:36:11] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-053924775_5C_c_n.fit (refine=affine, final=homography): dx=-18.26, dy=-17.27
+[10:36:11] 📐 Aligning stars… (32/80)
+[10:36:11] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-054324760_5C_c_n.fit (refine=affine, final=homography): dx=-17.14, dy=-17.72
+[10:36:12] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-054724764_5C_c_n.fit (refine=affine, final=homography): dx=-16.28, dy=-18.29
+[10:36:12] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-055124773_5C_c_n.fit (refine=affine, final=homography): dx=-15.62, dy=-18.26
+[10:36:12] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-060103731_5C_c_n.fit (refine=affine, final=homography): dx=-23.11, dy=60.45
+[10:36:12] 📐 Aligning stars… (36/80)
+[10:36:13] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-062240253_5C_c_n.fit (refine=affine, final=homography): dx=-71.92, dy=2.71
+[10:36:13] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-060903737_5C_c_n.fit (refine=affine, final=homography): dx=-21.94, dy=62.30
+[10:36:13] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-061840254_5C_c_n.fit (refine=affine, final=homography): dx=-72.90, dy=2.40
+[10:36:14] Astroalign delta for 7fdd72_d509fd_M 51_240s120_Astro_20261216-061440261_5C_c_n.fit (refine=affine, final=homography): dx=-74.79, dy=3.12
+[10:36:14] Pass 1 delta shifts: [79.94, 80.55, 52.99, 52.97, 58.54, 80.71, 1.68, 53.17, 52.87, 61.34 … (40 total)]
+[10:36:14] Within tolerance (≤ 0.20px): 1 frame(s)
+[10:36:14] 📐 Aligning stars… (40/80)
+[10:36:14] 📝 Finalize: 8 workers x 2 cv2 threads
+[10:36:14] 📝 Finalizing aligned outputs with 8 processes…
+[10:36:35] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-030948859_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:35] [AA tile 1] matches=510 x0=205 y0=153
+[10:36:35] [RANSAC] homography delta(DS) inliers=510/510 thr=3.0
+[10:36:35] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-030948859_4C_c_n.fit: warp=homography
+[10:36:35] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-030948859_4C_c_n_r.fit [homography]
+[10:36:35] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-034927058_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:35] [AA tile 1] matches=524 x0=205 y0=153
+[10:36:35] [RANSAC] homography delta(DS) inliers=524/524 thr=3.0
+[10:36:35] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-034927058_4C_c_n.fit: warp=homography
+[10:36:35] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-034927058_4C_c_n_r.fit [homography]
+[10:36:35] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-040127058_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:35] [AA tile 1] matches=527 x0=205 y0=153
+[10:36:35] [RANSAC] homography delta(DS) inliers=527/527 thr=3.0
+[10:36:35] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-040127058_4C_c_n.fit: warp=homography
+[10:36:35] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-040127058_4C_c_n_r.fit [homography]
+[10:36:35] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-033539480_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:35] [AA tile 1] matches=521 x0=205 y0=153
+[10:36:35] [RANSAC] homography delta(DS) inliers=521/521 thr=3.0
+[10:36:35] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-033539480_4C_c_n.fit: warp=homography
+[10:36:35] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-033539480_4C_c_n_r.fit [homography]
+[10:36:35] 📐 Aligning stars… (44/80)
+[10:36:35] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-035727056_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:35] [AA tile 1] matches=524 x0=205 y0=153
+[10:36:35] [RANSAC] homography delta(DS) inliers=524/524 thr=3.0
+[10:36:35] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-035727056_4C_c_n.fit: warp=homography
+[10:36:35] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-035727056_4C_c_n_r.fit [homography]
+[10:36:35] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-033939485_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:35] [AA tile 1] matches=525 x0=205 y0=153
+[10:36:35] [RANSAC] homography delta(DS) inliers=525/525 thr=3.0
+[10:36:35] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-033939485_4C_c_n.fit: warp=homography
+[10:36:35] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-033939485_4C_c_n_r.fit [homography]
+[10:36:35] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-041909706_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:35] [AA tile 1] matches=526 x0=205 y0=153
+[10:36:35] [RANSAC] homography delta(DS) inliers=526/526 thr=3.0
+[10:36:35] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-041909706_4C_c_n.fit: warp=homography
+[10:36:35] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-041909706_4C_c_n_r.fit [homography]
+[10:36:35] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-032739476_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:35] [AA tile 1] matches=525 x0=205 y0=153
+[10:36:35] [RANSAC] homography delta(DS) inliers=525/525 thr=3.0
+[10:36:35] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-032739476_4C_c_n.fit: warp=homography
+[10:36:35] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-032739476_4C_c_n_r.fit [homography]
+[10:36:35] 📐 Aligning stars… (48/80)
+[10:36:41] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-031748891_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:41] [AA tile 1] matches=520 x0=205 y0=153
+[10:36:41] [RANSAC] homography delta(DS) inliers=520/520 thr=3.0
+[10:36:41] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-031748891_4C_c_n.fit: warp=homography
+[10:36:41] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-031748891_4C_c_n_r.fit [homography]
+[10:36:42] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-035327052_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:42] [AA tile 1] matches=525 x0=205 y0=153
+[10:36:42] [RANSAC] homography delta(DS) inliers=525/525 thr=3.0
+[10:36:42] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-035327052_4C_c_n.fit: warp=homography
+[10:36:42] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-035327052_4C_c_n_r.fit [homography]
+[10:36:42] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-033139476_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:42] [AA tile 1] matches=520 x0=205 y0=153
+[10:36:42] [RANSAC] homography delta(DS) inliers=520/520 thr=3.0
+[10:36:42] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-033139476_4C_c_n.fit: warp=homography
+[10:36:42] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-033139476_4C_c_n_r.fit [homography]
+[10:36:42] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-041509700_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:42] [AA tile 1] matches=525 x0=205 y0=153
+[10:36:42] [RANSAC] homography delta(DS) inliers=525/525 thr=3.0
+[10:36:42] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-041509700_4C_c_n.fit: warp=homography
+[10:36:42] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-041509700_4C_c_n_r.fit [homography]
+[10:36:42] 📐 Aligning stars… (52/80)
+[10:36:42] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-031348870_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:42] [AA tile 1] matches=508 x0=205 y0=153
+[10:36:42] [RANSAC] homography delta(DS) inliers=508/508 thr=3.0
+[10:36:42] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-031348870_4C_c_n.fit: warp=homography
+[10:36:42] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-031348870_4C_c_n_r.fit [homography]
+[10:36:42] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-030548865_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:42] [AA tile 1] matches=504 x0=205 y0=153
+[10:36:42] [RANSAC] homography delta(DS) inliers=504/504 thr=3.0
+[10:36:42] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-030548865_4C_c_n.fit: warp=homography
+[10:36:42] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-030548865_4C_c_n_r.fit [homography]
+[10:36:42] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-041109698_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:42] [AA tile 1] matches=523 x0=205 y0=153
+[10:36:42] [RANSAC] homography delta(DS) inliers=523/523 thr=3.0
+[10:36:42] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-041109698_4C_c_n.fit: warp=homography
+[10:36:42] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-041109698_4C_c_n_r.fit [homography]
+[10:36:42] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-040709710_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:42] [AA tile 1] matches=563 x0=205 y0=153
+[10:36:42] [RANSAC] homography delta(DS) inliers=563/563 thr=3.0
+[10:36:42] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-040709710_4C_c_n.fit: warp=homography
+[10:36:42] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-040709710_4C_c_n_r.fit [homography]
+[10:36:42] 📐 Aligning stars… (56/80)
+[10:36:47] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-043251201_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:47] [AA tile 1] matches=522 x0=205 y0=153
+[10:36:47] [RANSAC] homography delta(DS) inliers=522/522 thr=3.0
+[10:36:47] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-043251201_4C_c_n.fit: warp=homography
+[10:36:47] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-043251201_4C_c_n_r.fit [homography]
+[10:36:47] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-042851194_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:47] [AA tile 1] matches=521 x0=205 y0=153
+[10:36:47] [RANSAC] homography delta(DS) inliers=521/521 thr=3.0
+[10:36:47] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-042851194_4C_c_n.fit: warp=homography
+[10:36:47] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-042851194_4C_c_n_r.fit [homography]
+[10:36:48] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-043651210_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:48] [AA tile 1] matches=532 x0=205 y0=153
+[10:36:48] [RANSAC] homography delta(DS) inliers=532/532 thr=3.0
+[10:36:48] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-043651210_4C_c_n.fit: warp=homography
+[10:36:48] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-043651210_4C_c_n_r.fit [homography]
+[10:36:48] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-042451191_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:48] [AA tile 1] matches=521 x0=205 y0=153
+[10:36:48] [RANSAC] homography delta(DS) inliers=521/521 thr=3.0
+[10:36:48] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-042451191_4C_c_n.fit: warp=homography
+[10:36:48] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-042451191_4C_c_n_r.fit [homography]
+[10:36:48] 📐 Aligning stars… (60/80)
+[10:36:48] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-052549650_5C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:48] [AA tile 1] matches=511 x0=205 y0=153
+[10:36:48] [RANSAC] homography delta(DS) inliers=511/511 thr=3.0
+[10:36:48] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-052549650_5C_c_n.fit: warp=homography
+[10:36:48] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-052549650_5C_c_n_r.fit [homography]
+[10:36:48] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-050413722_5C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:48] [AA tile 1] matches=528 x0=205 y0=153
+[10:36:48] [RANSAC] homography delta(DS) inliers=528/528 thr=3.0
+[10:36:48] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-050413722_5C_c_n.fit: warp=homography
+[10:36:48] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-050413722_5C_c_n_r.fit [homography]
+[10:36:48] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-052949654_5C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:48] [AA tile 1] matches=519 x0=205 y0=153
+[10:36:48] [RANSAC] homography delta(DS) inliers=519/519 thr=3.0
+[10:36:48] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-052949654_5C_c_n.fit: warp=homography
+[10:36:48] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-052949654_5C_c_n_r.fit [homography]
+[10:36:48] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-053349663_5C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:48] [AA tile 1] matches=512 x0=205 y0=153
+[10:36:48] [RANSAC] homography delta(DS) inliers=512/512 thr=3.0
+[10:36:48] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-053349663_5C_c_n.fit: warp=homography
+[10:36:48] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-053349663_5C_c_n_r.fit [homography]
+[10:36:48] 📐 Aligning stars… (64/80)
+[10:36:52] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-045027103_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:52] [AA tile 1] matches=532 x0=205 y0=153
+[10:36:52] [RANSAC] homography delta(DS) inliers=532/532 thr=3.0
+[10:36:52] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-045027103_4C_c_n.fit: warp=homography
+[10:36:52] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-045027103_4C_c_n_r.fit [homography]
+[10:36:52] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-051213717_5C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:52] [AA tile 1] matches=516 x0=205 y0=153
+[10:36:52] [RANSAC] homography delta(DS) inliers=516/516 thr=3.0
+[10:36:52] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-051213717_5C_c_n.fit: warp=homography
+[10:36:52] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-051213717_5C_c_n_r.fit [homography]
+[10:36:53] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-051613721_5C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:53] [AA tile 1] matches=510 x0=205 y0=153
+[10:36:53] [RANSAC] homography delta(DS) inliers=510/510 thr=3.0
+[10:36:53] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-051613721_5C_c_n.fit: warp=homography
+[10:36:53] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-051613721_5C_c_n_r.fit [homography]
+[10:36:53] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-044627099_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:53] [AA tile 1] matches=523 x0=205 y0=153
+[10:36:53] [RANSAC] homography delta(DS) inliers=523/523 thr=3.0
+[10:36:53] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-044627099_4C_c_n.fit: warp=homography
+[10:36:53] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-044627099_4C_c_n_r.fit [homography]
+[10:36:53] 📐 Aligning stars… (68/80)
+[10:36:53] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-053924775_5C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:53] [AA tile 1] matches=522 x0=205 y0=153
+[10:36:53] [RANSAC] homography delta(DS) inliers=522/522 thr=3.0
+[10:36:53] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-053924775_5C_c_n.fit: warp=homography
+[10:36:53] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-053924775_5C_c_n_r.fit [homography]
+[10:36:53] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-044227113_4C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:53] [AA tile 1] matches=527 x0=205 y0=153
+[10:36:53] [RANSAC] homography delta(DS) inliers=527/527 thr=3.0
+[10:36:53] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-044227113_4C_c_n.fit: warp=homography
+[10:36:53] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-044227113_4C_c_n_r.fit [homography]
+[10:36:54] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-052149641_5C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:54] [AA tile 1] matches=520 x0=205 y0=153
+[10:36:54] [RANSAC] homography delta(DS) inliers=520/520 thr=3.0
+[10:36:54] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-052149641_5C_c_n.fit: warp=homography
+[10:36:54] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-052149641_5C_c_n_r.fit [homography]
+[10:36:54] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-050813714_5C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:54] [AA tile 1] matches=520 x0=205 y0=153
+[10:36:54] [RANSAC] homography delta(DS) inliers=520/520 thr=3.0
+[10:36:54] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-050813714_5C_c_n.fit: warp=homography
+[10:36:54] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-050813714_5C_c_n_r.fit [homography]
+[10:36:54] 📐 Aligning stars… (72/80)
+[10:36:58] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-054724764_5C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:58] [AA tile 1] matches=521 x0=205 y0=153
+[10:36:58] [RANSAC] homography delta(DS) inliers=521/521 thr=3.0
+[10:36:58] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-054724764_5C_c_n.fit: warp=homography
+[10:36:58] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-054724764_5C_c_n_r.fit [homography]
+[10:36:58] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-054324760_5C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:58] [AA tile 1] matches=511 x0=205 y0=153
+[10:36:58] [RANSAC] homography delta(DS) inliers=511/511 thr=3.0
+[10:36:58] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-054324760_5C_c_n.fit: warp=homography
+[10:36:58] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-054324760_5C_c_n_r.fit [homography]
+[10:36:58] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-060103731_5C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:58] [AA tile 1] matches=496 x0=205 y0=153
+[10:36:58] [RANSAC] homography delta(DS) inliers=496/496 thr=3.0
+[10:36:58] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-060103731_5C_c_n.fit: warp=homography
+[10:36:58] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-060103731_5C_c_n_r.fit [homography]
+[10:36:58] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-055124773_5C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:58] [AA tile 1] matches=522 x0=205 y0=153
+[10:36:58] [RANSAC] homography delta(DS) inliers=522/522 thr=3.0
+[10:36:58] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-055124773_5C_c_n.fit: warp=homography
+[10:36:58] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-055124773_5C_c_n_r.fit [homography]
+[10:36:58] 📐 Aligning stars… (76/80)
+[10:36:59] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-061840254_5C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:59] [AA tile 1] matches=502 x0=205 y0=153
+[10:36:59] [RANSAC] homography delta(DS) inliers=502/502 thr=3.0
+[10:36:59] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-061840254_5C_c_n.fit: warp=homography
+[10:36:59] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-061840254_5C_c_n_r.fit [homography]
+[10:36:59] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-062240253_5C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:59] [AA tile 1] matches=496 x0=205 y0=153
+[10:36:59] [RANSAC] homography delta(DS) inliers=496/496 thr=3.0
+[10:36:59] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-062240253_5C_c_n.fit: warp=homography
+[10:36:59] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-062240253_5C_c_n_r.fit [homography]
+[10:36:59] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-060903737_5C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:36:59] [AA tile 1] matches=471 x0=205 y0=153
+[10:36:59] [RANSAC] homography delta(DS) inliers=471/471 thr=3.0
+[10:36:59] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-060903737_5C_c_n.fit: warp=homography
+[10:36:59] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-060903737_5C_c_n_r.fit [homography]
+[10:37:00] [finalize] base=7fdd72_d509fd_M 51_240s120_Astro_20261216-061440261_5C_c_n.fit model=homography det_sigma=3.0 minarea=5 limit_stars=1000
+[10:37:00] [AA tile 1] matches=487 x0=205 y0=153
+[10:37:00] [RANSAC] homography delta(DS) inliers=487/487 thr=3.0
+[10:37:00] 🌀 Distortion Correction on 7fdd72_d509fd_M 51_240s120_Astro_20261216-061440261_5C_c_n.fit: warp=homography
+[10:37:00] 💾 Wrote 7fdd72_d509fd_M 51_240s120_Astro_20261216-061440261_5C_c_n_r.fit [homography]
+[10:37:00] 📐 Aligning stars… (80/80)
+[10:37:00] 📌 Marked 7fdd72_d509fd_M 51_240s120_Astro_20261216-040709710_4C_c_n_r.fit as the registration reference (SAS_REF).
+[10:37:00] ✅ Transform file saved as alignment_transforms.sasd
+[10:37:02] 📏 Phase: Star alignment complete.
+[10:37:02] Registration complete. Valid frames: 40/40.
+[10:37:02] ✅ Transform file saved as alignment_transforms.sasd (v2)
+[10:37:02] ⚡ Fast mode: Alignment summary: 40 succeeded, 0 rejected.
+[10:37:02] Group 'Astro - 240.0s (4096x3072) [G120]' has 40 file(s) after filtering.
+[10:37:02] 🧪 Multi-frame PSF-aware deconvolution enabled. Running normal integration / rejection prepass first.
+[10:37:02] 🧾 Drizzle dict: Astro - 240.0s (4096x3072) [G120]:off
+[10:37:02] 🧪 Rejection prepass: 1 group(s), 40 aligned frame(s).
+[10:37:02] 🔹 [1/1] Rejection prepass for 'Astro - 240.0s (4096x3072) [G120]' with 40 file(s)…
+[10:37:02] 🔆 Phase: Aperture flux normalization for 'Astro - 240.0s (4096x3072) [G120]' (40 frames)
+[10:37:06] 🔆 AFN: 472 photometry stars (of 967 detections), FWHM 4.84px, aperture r=12.1px, annulus 19.4-31.5px, grid 128x96 @ 32px
+[10:37:06] 🔆 AFN: using 8 processes
+[10:37:11] 🔆 AFN measuring 10/40
+[10:37:13] 🔆 AFN measuring 20/40
+[10:37:14] 🔆 AFN measuring 30/40
+[10:37:14] 🔆 AFN measuring 40/40
+[10:37:24] 🔆 AFN fitted 40 frames: brightness maps constant 38, smooth 0.60 1, quadratic 1; field variation median 0.0%, max 7.1%
+[10:37:24] 🔆 AFN held-out star prediction vs a global scale: median 0.0% better, 90th 0.0%
+[10:37:24] 🔆 AFN sky maps: cubic 13, quadratic 12, plane 12, smooth fine 1, smooth 1, constant 1
+[10:37:24] 🔆 AFN held-out sky prediction vs a global offset: median 0.5% better
+[10:37:24] ⚠️ AFN: 1 map(s) were held to the range the stars support (or to 2x) where they would have extrapolated further.
+[10:37:24] 🔆 AFN timing: measure 12.1s, fit 9.6s
+[10:37:24] ✅ Aperture flux normalization ready for 'Astro - 240.0s (4096x3072) [G120]'
+[10:37:24] Starting integration for group 'Astro - 240.0s (4096x3072) [G120]' with 40 files.
+[10:37:24] 🧭 Geometry audit 'Astro - 240.0s (4096x3072) [G120]': canvas 4096x3072 from [0] 7fdd72_d509fd_M 51_240s120_Astro_20261216-030548865_4C_c_n_r.fit | 40 frame(s) -> 4096x3072 x40
+[10:37:24]    📂 source folders: M_51 x40
+[10:37:25] 🧪 Rejection GPU backend passed self-test.
+[10:37:25] 📊 Stacking group 'Astro - 240.0s (4096x3072) [G120]' with Weighted Winsorized Sigma Clipping [GPU]
+[10:37:25] 🔧 Row-band mode: 16 rows × 4096px full width (<class 'numpy.float32'>)
+[10:37:25] ⚖️ Weight range for 'Astro - 240.0s (4096x3072) [G120]': min=0.530 max=1.294 mean=1.033
+[10:37:25] 🔧 Integrating 192 tiles (GPU, 192×1 grid, chunk 16×4096, prefetch=5)…
+[10:37:25] GPU transfer mode: two-slot pinned CUDA pipeline, cached frame weights.
+[10:37:25]   🔧 Tile 1/192 [Astro - 240.0s (4096x3072) [G120]] — 31.5 MPx/s
+[10:37:25]   🔧 Tile 2/192 [Astro - 240.0s (4096x3072) [G120]] — 140.4 MPx/s
+[10:37:25]   🔧 Tile 3/192 [Astro - 240.0s (4096x3072) [G120]] — 160.3 MPx/s
+[10:37:26]   🔧 Tile 4/192 [Astro - 240.0s (4096x3072) [G120]] — 152.9 MPx/s
+[10:37:26]   🔧 Tile 5/192 [Astro - 240.0s (4096x3072) [G120]] — 152.4 MPx/s
+[10:37:26]   🔧 Tile 6/192 [Astro - 240.0s (4096x3072) [G120]] — 171.0 MPx/s
+[10:37:26]   🔧 Tile 7/192 [Astro - 240.0s (4096x3072) [G120]] — 144.6 MPx/s
+[10:37:26]   🔧 Tile 8/192 [Astro - 240.0s (4096x3072) [G120]] — 147.1 MPx/s
+[10:37:26]   🔧 Tile 9/192 [Astro - 240.0s (4096x3072) [G120]] — 130.0 MPx/s
+[10:37:26]   🔧 Tile 10/192 [Astro - 240.0s (4096x3072) [G120]] — 135.9 MPx/s
+[10:37:26]   🔧 Tile 11/192 [Astro - 240.0s (4096x3072) [G120]] — 144.9 MPx/s
+[10:37:26]   🔧 Tile 12/192 [Astro - 240.0s (4096x3072) [G120]] — 135.4 MPx/s
+[10:37:26]   🔧 Tile 13/192 [Astro - 240.0s (4096x3072) [G120]] — 156.8 MPx/s
+[10:37:26]   🔧 Tile 14/192 [Astro - 240.0s (4096x3072) [G120]] — 142.0 MPx/s
+[10:37:26]   🔧 Tile 15/192 [Astro - 240.0s (4096x3072) [G120]] — 145.2 MPx/s
+[10:37:26]   🔧 Tile 16/192 [Astro - 240.0s (4096x3072) [G120]] — 140.5 MPx/s
+[10:37:26]   🔧 Tile 17/192 [Astro - 240.0s (4096x3072) [G120]] — 130.2 MPx/s
+[10:37:26]   🔧 Tile 18/192 [Astro - 240.0s (4096x3072) [G120]] — 156.2 MPx/s
+[10:37:26]   🔧 Tile 19/192 [Astro - 240.0s (4096x3072) [G120]] — 149.3 MPx/s
+[10:37:26]   🔧 Tile 20/192 [Astro - 240.0s (4096x3072) [G120]] — 124.0 MPx/s
+[10:37:26]   🔧 Tile 21/192 [Astro - 240.0s (4096x3072) [G120]] — 133.4 MPx/s
+[10:37:27]   🔧 Tile 22/192 [Astro - 240.0s (4096x3072) [G120]] — 124.5 MPx/s
+[10:37:27]   🔧 Tile 23/192 [Astro - 240.0s (4096x3072) [G120]] — 134.0 MPx/s
+[10:37:27]   🔧 Tile 24/192 [Astro - 240.0s (4096x3072) [G120]] — 157.5 MPx/s
+[10:37:27]   🔧 Tile 25/192 [Astro - 240.0s (4096x3072) [G120]] — 136.0 MPx/s
+[10:37:27]   🔧 Tile 26/192 [Astro - 240.0s (4096x3072) [G120]] — 136.1 MPx/s
+[10:37:27]   🔧 Tile 27/192 [Astro - 240.0s (4096x3072) [G120]] — 133.0 MPx/s
+[10:37:27]   🔧 Tile 28/192 [Astro - 240.0s (4096x3072) [G120]] — 133.0 MPx/s
+[10:37:27]   🔧 Tile 29/192 [Astro - 240.0s (4096x3072) [G120]] — 144.2 MPx/s
+[10:37:27]   🔧 Tile 30/192 [Astro - 240.0s (4096x3072) [G120]] — 154.9 MPx/s
+[10:37:27]   🔧 Tile 31/192 [Astro - 240.0s (4096x3072) [G120]] — 152.6 MPx/s
+[10:37:27]   🔧 Tile 32/192 [Astro - 240.0s (4096x3072) [G120]] — 147.2 MPx/s
+[10:37:27]   🔧 Tile 33/192 [Astro - 240.0s (4096x3072) [G120]] — 149.5 MPx/s
+[10:37:27]   🔧 Tile 34/192 [Astro - 240.0s (4096x3072) [G120]] — 130.6 MPx/s
+[10:37:27]   🔧 Tile 35/192 [Astro - 240.0s (4096x3072) [G120]] — 153.6 MPx/s
+[10:37:27]   🔧 Tile 36/192 [Astro - 240.0s (4096x3072) [G120]] — 162.1 MPx/s
+[10:37:27]   🔧 Tile 37/192 [Astro - 240.0s (4096x3072) [G120]] — 145.2 MPx/s
+[10:37:27]   🔧 Tile 38/192 [Astro - 240.0s (4096x3072) [G120]] — 141.4 MPx/s
+[10:37:28]   🔧 Tile 39/192 [Astro - 240.0s (4096x3072) [G120]] — 120.3 MPx/s
+[10:37:28]   🔧 Tile 40/192 [Astro - 240.0s (4096x3072) [G120]] — 144.8 MPx/s
+[10:37:28]   🔧 Tile 41/192 [Astro - 240.0s (4096x3072) [G120]] — 148.8 MPx/s
+[10:37:28]   🔧 Tile 42/192 [Astro - 240.0s (4096x3072) [G120]] — 138.5 MPx/s
+[10:37:28]   🔧 Tile 43/192 [Astro - 240.0s (4096x3072) [G120]] — 156.8 MPx/s
+[10:37:28]   🔧 Tile 44/192 [Astro - 240.0s (4096x3072) [G120]] — 141.2 MPx/s
+[10:37:28]   🔧 Tile 45/192 [Astro - 240.0s (4096x3072) [G120]] — 144.9 MPx/s
+[10:37:28]   🔧 Tile 46/192 [Astro - 240.0s (4096x3072) [G120]] — 141.9 MPx/s
+[10:37:28]   🔧 Tile 47/192 [Astro - 240.0s (4096x3072) [G120]] — 145.2 MPx/s
+[10:37:28]   🔧 Tile 48/192 [Astro - 240.0s (4096x3072) [G120]] — 149.8 MPx/s
+[10:37:28]   🔧 Tile 49/192 [Astro - 240.0s (4096x3072) [G120]] — 168.2 MPx/s
+[10:37:28]   🔧 Tile 50/192 [Astro - 240.0s (4096x3072) [G120]] — 143.7 MPx/s
+[10:37:28]   🔧 Tile 51/192 [Astro - 240.0s (4096x3072) [G120]] — 140.2 MPx/s
+[10:37:28]   🔧 Tile 52/192 [Astro - 240.0s (4096x3072) [G120]] — 141.1 MPx/s
+[10:37:28]   🔧 Tile 53/192 [Astro - 240.0s (4096x3072) [G120]] — 141.0 MPx/s
+[10:37:28]   🔧 Tile 54/192 [Astro - 240.0s (4096x3072) [G120]] — 137.2 MPx/s
+[10:37:28]   🔧 Tile 55/192 [Astro - 240.0s (4096x3072) [G120]] — 153.2 MPx/s
+[10:37:28]   🔧 Tile 56/192 [Astro - 240.0s (4096x3072) [G120]] — 149.5 MPx/s
+[10:37:29]   🔧 Tile 57/192 [Astro - 240.0s (4096x3072) [G120]] — 162.0 MPx/s
+[10:37:29]   🔧 Tile 58/192 [Astro - 240.0s (4096x3072) [G120]] — 141.9 MPx/s
+[10:37:29]   🔧 Tile 59/192 [Astro - 240.0s (4096x3072) [G120]] — 153.3 MPx/s
+[10:37:29]   🔧 Tile 60/192 [Astro - 240.0s (4096x3072) [G120]] — 152.6 MPx/s
+[10:37:29]   🔧 Tile 61/192 [Astro - 240.0s (4096x3072) [G120]] — 156.6 MPx/s
+[10:37:29]   🔧 Tile 62/192 [Astro - 240.0s (4096x3072) [G120]] — 154.5 MPx/s
+[10:37:29]   🔧 Tile 63/192 [Astro - 240.0s (4096x3072) [G120]] — 146.9 MPx/s
+[10:37:29]   🔧 Tile 64/192 [Astro - 240.0s (4096x3072) [G120]] — 153.0 MPx/s
+[10:37:29]   🔧 Tile 65/192 [Astro - 240.0s (4096x3072) [G120]] — 151.1 MPx/s
+[10:37:29]   🔧 Tile 66/192 [Astro - 240.0s (4096x3072) [G120]] — 141.5 MPx/s
+[10:37:29]   🔧 Tile 67/192 [Astro - 240.0s (4096x3072) [G120]] — 144.7 MPx/s
+[10:37:29]   🔧 Tile 68/192 [Astro - 240.0s (4096x3072) [G120]] — 151.4 MPx/s
+[10:37:29]   🔧 Tile 69/192 [Astro - 240.0s (4096x3072) [G120]] — 155.6 MPx/s
+[10:37:29]   🔧 Tile 70/192 [Astro - 240.0s (4096x3072) [G120]] — 157.3 MPx/s
+[10:37:29]   🔧 Tile 71/192 [Astro - 240.0s (4096x3072) [G120]] — 141.7 MPx/s
+[10:37:29]   🔧 Tile 72/192 [Astro - 240.0s (4096x3072) [G120]] — 152.5 MPx/s
+[10:37:29]   🔧 Tile 73/192 [Astro - 240.0s (4096x3072) [G120]] — 152.2 MPx/s
+[10:37:29]   🔧 Tile 74/192 [Astro - 240.0s (4096x3072) [G120]] — 146.1 MPx/s
+[10:37:29]   🔧 Tile 75/192 [Astro - 240.0s (4096x3072) [G120]] — 142.3 MPx/s
+[10:37:30]   🔧 Tile 76/192 [Astro - 240.0s (4096x3072) [G120]] — 139.9 MPx/s
+[10:37:30]   🔧 Tile 77/192 [Astro - 240.0s (4096x3072) [G120]] — 141.5 MPx/s
+[10:37:30]   🔧 Tile 78/192 [Astro - 240.0s (4096x3072) [G120]] — 144.9 MPx/s
+[10:37:30]   🔧 Tile 79/192 [Astro - 240.0s (4096x3072) [G120]] — 157.2 MPx/s
+[10:37:30]   🔧 Tile 80/192 [Astro - 240.0s (4096x3072) [G120]] — 145.6 MPx/s
+[10:37:30]   🔧 Tile 81/192 [Astro - 240.0s (4096x3072) [G120]] — 155.4 MPx/s
+[10:37:30]   🔧 Tile 82/192 [Astro - 240.0s (4096x3072) [G120]] — 153.2 MPx/s
+[10:37:30]   🔧 Tile 83/192 [Astro - 240.0s (4096x3072) [G120]] — 148.0 MPx/s
+[10:37:30]   🔧 Tile 84/192 [Astro - 240.0s (4096x3072) [G120]] — 129.4 MPx/s
+[10:37:30]   🔧 Tile 85/192 [Astro - 240.0s (4096x3072) [G120]] — 153.5 MPx/s
+[10:37:30]   🔧 Tile 86/192 [Astro - 240.0s (4096x3072) [G120]] — 152.7 MPx/s
+[10:37:30]   🔧 Tile 87/192 [Astro - 240.0s (4096x3072) [G120]] — 153.6 MPx/s
+[10:37:30]   🔧 Tile 88/192 [Astro - 240.0s (4096x3072) [G120]] — 144.0 MPx/s
+[10:37:30]   🔧 Tile 89/192 [Astro - 240.0s (4096x3072) [G120]] — 146.2 MPx/s
+[10:37:30]   🔧 Tile 90/192 [Astro - 240.0s (4096x3072) [G120]] — 150.9 MPx/s
+[10:37:30]   🔧 Tile 91/192 [Astro - 240.0s (4096x3072) [G120]] — 156.0 MPx/s
+[10:37:30]   🔧 Tile 92/192 [Astro - 240.0s (4096x3072) [G120]] — 139.6 MPx/s
+[10:37:30]   🔧 Tile 93/192 [Astro - 240.0s (4096x3072) [G120]] — 146.9 MPx/s
+[10:37:31]   🔧 Tile 94/192 [Astro - 240.0s (4096x3072) [G120]] — 153.1 MPx/s
+[10:37:31]   🔧 Tile 95/192 [Astro - 240.0s (4096x3072) [G120]] — 161.7 MPx/s
+[10:37:31]   🔧 Tile 96/192 [Astro - 240.0s (4096x3072) [G120]] — 145.1 MPx/s
+[10:37:31]   🔧 Tile 97/192 [Astro - 240.0s (4096x3072) [G120]] — 156.6 MPx/s
+[10:37:31]   🔧 Tile 98/192 [Astro - 240.0s (4096x3072) [G120]] — 152.5 MPx/s
+[10:37:31]   🔧 Tile 99/192 [Astro - 240.0s (4096x3072) [G120]] — 148.6 MPx/s
+[10:37:31]   🔧 Tile 100/192 [Astro - 240.0s (4096x3072) [G120]] — 171.4 MPx/s
+[10:37:31]   🔧 Tile 101/192 [Astro - 240.0s (4096x3072) [G120]] — 154.2 MPx/s
+[10:37:31]   🔧 Tile 102/192 [Astro - 240.0s (4096x3072) [G120]] — 152.8 MPx/s
+[10:37:31]   🔧 Tile 103/192 [Astro - 240.0s (4096x3072) [G120]] — 142.6 MPx/s
+[10:37:31]   🔧 Tile 104/192 [Astro - 240.0s (4096x3072) [G120]] — 147.6 MPx/s
+[10:37:31]   🔧 Tile 105/192 [Astro - 240.0s (4096x3072) [G120]] — 135.5 MPx/s
+[10:37:31]   🔧 Tile 106/192 [Astro - 240.0s (4096x3072) [G120]] — 148.9 MPx/s
+[10:37:31]   🔧 Tile 107/192 [Astro - 240.0s (4096x3072) [G120]] — 151.0 MPx/s
+[10:37:31]   🔧 Tile 108/192 [Astro - 240.0s (4096x3072) [G120]] — 132.0 MPx/s
+[10:37:31]   🔧 Tile 109/192 [Astro - 240.0s (4096x3072) [G120]] — 149.3 MPx/s
+[10:37:31]   🔧 Tile 110/192 [Astro - 240.0s (4096x3072) [G120]] — 153.5 MPx/s
+[10:37:31]   🔧 Tile 111/192 [Astro - 240.0s (4096x3072) [G120]] — 157.4 MPx/s
+[10:37:31]   🔧 Tile 112/192 [Astro - 240.0s (4096x3072) [G120]] — 144.3 MPx/s
+[10:37:32]   🔧 Tile 113/192 [Astro - 240.0s (4096x3072) [G120]] — 154.2 MPx/s
+[10:37:32]   🔧 Tile 114/192 [Astro - 240.0s (4096x3072) [G120]] — 149.6 MPx/s
+[10:37:32]   🔧 Tile 115/192 [Astro - 240.0s (4096x3072) [G120]] — 154.1 MPx/s
+[10:37:32]   🔧 Tile 116/192 [Astro - 240.0s (4096x3072) [G120]] — 158.7 MPx/s
+[10:37:32]   🔧 Tile 117/192 [Astro - 240.0s (4096x3072) [G120]] — 158.1 MPx/s
+[10:37:32]   🔧 Tile 118/192 [Astro - 240.0s (4096x3072) [G120]] — 155.7 MPx/s
+[10:37:32]   🔧 Tile 119/192 [Astro - 240.0s (4096x3072) [G120]] — 161.6 MPx/s
+[10:37:32]   🔧 Tile 120/192 [Astro - 240.0s (4096x3072) [G120]] — 157.5 MPx/s
+[10:37:32]   🔧 Tile 121/192 [Astro - 240.0s (4096x3072) [G120]] — 150.4 MPx/s
+[10:37:32]   🔧 Tile 122/192 [Astro - 240.0s (4096x3072) [G120]] — 144.6 MPx/s
+[10:37:32]   🔧 Tile 123/192 [Astro - 240.0s (4096x3072) [G120]] — 152.7 MPx/s
+[10:37:32]   🔧 Tile 124/192 [Astro - 240.0s (4096x3072) [G120]] — 152.6 MPx/s
+[10:37:32]   🔧 Tile 125/192 [Astro - 240.0s (4096x3072) [G120]] — 156.0 MPx/s
+[10:37:32]   🔧 Tile 126/192 [Astro - 240.0s (4096x3072) [G120]] — 155.3 MPx/s
+[10:37:32]   🔧 Tile 127/192 [Astro - 240.0s (4096x3072) [G120]] — 144.6 MPx/s
+[10:37:32]   🔧 Tile 128/192 [Astro - 240.0s (4096x3072) [G120]] — 155.9 MPx/s
+[10:37:32]   🔧 Tile 129/192 [Astro - 240.0s (4096x3072) [G120]] — 139.8 MPx/s
+[10:37:32]   🔧 Tile 130/192 [Astro - 240.0s (4096x3072) [G120]] — 163.2 MPx/s
+[10:37:32]   🔧 Tile 131/192 [Astro - 240.0s (4096x3072) [G120]] — 145.6 MPx/s
+[10:37:33]   🔧 Tile 132/192 [Astro - 240.0s (4096x3072) [G120]] — 144.9 MPx/s
+[10:37:33]   🔧 Tile 133/192 [Astro - 240.0s (4096x3072) [G120]] — 144.3 MPx/s
+[10:37:33]   🔧 Tile 134/192 [Astro - 240.0s (4096x3072) [G120]] — 152.0 MPx/s
+[10:37:33]   🔧 Tile 135/192 [Astro - 240.0s (4096x3072) [G120]] — 153.8 MPx/s
+[10:37:33]   🔧 Tile 136/192 [Astro - 240.0s (4096x3072) [G120]] — 148.1 MPx/s
+[10:37:33]   🔧 Tile 137/192 [Astro - 240.0s (4096x3072) [G120]] — 156.4 MPx/s
+[10:37:33]   🔧 Tile 138/192 [Astro - 240.0s (4096x3072) [G120]] — 159.1 MPx/s
+[10:37:33]   🔧 Tile 139/192 [Astro - 240.0s (4096x3072) [G120]] — 156.9 MPx/s
+[10:37:33]   🔧 Tile 140/192 [Astro - 240.0s (4096x3072) [G120]] — 149.7 MPx/s
+[10:37:33]   🔧 Tile 141/192 [Astro - 240.0s (4096x3072) [G120]] — 152.3 MPx/s
+[10:37:33]   🔧 Tile 142/192 [Astro - 240.0s (4096x3072) [G120]] — 155.3 MPx/s
+[10:37:33]   🔧 Tile 143/192 [Astro - 240.0s (4096x3072) [G120]] — 145.0 MPx/s
+[10:37:33]   🔧 Tile 144/192 [Astro - 240.0s (4096x3072) [G120]] — 137.4 MPx/s
+[10:37:33]   🔧 Tile 145/192 [Astro - 240.0s (4096x3072) [G120]] — 173.7 MPx/s
+[10:37:33]   🔧 Tile 146/192 [Astro - 240.0s (4096x3072) [G120]] — 171.2 MPx/s
+[10:37:33]   🔧 Tile 147/192 [Astro - 240.0s (4096x3072) [G120]] — 138.2 MPx/s
+[10:37:33]   🔧 Tile 148/192 [Astro - 240.0s (4096x3072) [G120]] — 146.0 MPx/s
+[10:37:33]   🔧 Tile 149/192 [Astro - 240.0s (4096x3072) [G120]] — 150.7 MPx/s
+[10:37:34]   🔧 Tile 150/192 [Astro - 240.0s (4096x3072) [G120]] — 156.6 MPx/s
+[10:37:34]   🔧 Tile 151/192 [Astro - 240.0s (4096x3072) [G120]] — 162.0 MPx/s
+[10:37:34]   🔧 Tile 152/192 [Astro - 240.0s (4096x3072) [G120]] — 162.9 MPx/s
+[10:37:34]   🔧 Tile 153/192 [Astro - 240.0s (4096x3072) [G120]] — 155.5 MPx/s
+[10:37:34]   🔧 Tile 154/192 [Astro - 240.0s (4096x3072) [G120]] — 158.9 MPx/s
+[10:37:34]   🔧 Tile 155/192 [Astro - 240.0s (4096x3072) [G120]] — 143.5 MPx/s
+[10:37:34]   🔧 Tile 156/192 [Astro - 240.0s (4096x3072) [G120]] — 166.2 MPx/s
+[10:37:34]   🔧 Tile 157/192 [Astro - 240.0s (4096x3072) [G120]] — 157.4 MPx/s
+[10:37:34]   🔧 Tile 158/192 [Astro - 240.0s (4096x3072) [G120]] — 147.3 MPx/s
+[10:37:34]   🔧 Tile 159/192 [Astro - 240.0s (4096x3072) [G120]] — 159.5 MPx/s
+[10:37:34]   🔧 Tile 160/192 [Astro - 240.0s (4096x3072) [G120]] — 145.3 MPx/s
+[10:37:34]   🔧 Tile 161/192 [Astro - 240.0s (4096x3072) [G120]] — 151.9 MPx/s
+[10:37:34]   🔧 Tile 162/192 [Astro - 240.0s (4096x3072) [G120]] — 154.8 MPx/s
+[10:37:34]   🔧 Tile 163/192 [Astro - 240.0s (4096x3072) [G120]] — 142.1 MPx/s
+[10:37:34]   🔧 Tile 164/192 [Astro - 240.0s (4096x3072) [G120]] — 137.0 MPx/s
+[10:37:34]   🔧 Tile 165/192 [Astro - 240.0s (4096x3072) [G120]] — 152.0 MPx/s
+[10:37:34]   🔧 Tile 166/192 [Astro - 240.0s (4096x3072) [G120]] — 140.9 MPx/s
+[10:37:34]   🔧 Tile 167/192 [Astro - 240.0s (4096x3072) [G120]] — 151.2 MPx/s
+[10:37:34]   🔧 Tile 168/192 [Astro - 240.0s (4096x3072) [G120]] — 143.1 MPx/s
+[10:37:35]   🔧 Tile 169/192 [Astro - 240.0s (4096x3072) [G120]] — 158.1 MPx/s
+[10:37:35]   🔧 Tile 170/192 [Astro - 240.0s (4096x3072) [G120]] — 135.8 MPx/s
+[10:37:35]   🔧 Tile 171/192 [Astro - 240.0s (4096x3072) [G120]] — 166.1 MPx/s
+[10:37:35]   🔧 Tile 172/192 [Astro - 240.0s (4096x3072) [G120]] — 144.5 MPx/s
+[10:37:35]   🔧 Tile 173/192 [Astro - 240.0s (4096x3072) [G120]] — 147.1 MPx/s
+[10:37:35]   🔧 Tile 174/192 [Astro - 240.0s (4096x3072) [G120]] — 148.4 MPx/s
+[10:37:35]   🔧 Tile 175/192 [Astro - 240.0s (4096x3072) [G120]] — 147.4 MPx/s
+[10:37:35]   🔧 Tile 176/192 [Astro - 240.0s (4096x3072) [G120]] — 157.9 MPx/s
+[10:37:35]   🔧 Tile 177/192 [Astro - 240.0s (4096x3072) [G120]] — 155.6 MPx/s
+[10:37:35]   🔧 Tile 178/192 [Astro - 240.0s (4096x3072) [G120]] — 146.3 MPx/s
+[10:37:35]   🔧 Tile 179/192 [Astro - 240.0s (4096x3072) [G120]] — 149.1 MPx/s
+[10:37:35]   🔧 Tile 180/192 [Astro - 240.0s (4096x3072) [G120]] — 145.5 MPx/s
+[10:37:35]   🔧 Tile 181/192 [Astro - 240.0s (4096x3072) [G120]] — 150.5 MPx/s
+[10:37:35]   🔧 Tile 182/192 [Astro - 240.0s (4096x3072) [G120]] — 153.9 MPx/s
+[10:37:35]   🔧 Tile 183/192 [Astro - 240.0s (4096x3072) [G120]] — 144.7 MPx/s
+[10:37:35]   🔧 Tile 184/192 [Astro - 240.0s (4096x3072) [G120]] — 147.6 MPx/s
+[10:37:35]   🔧 Tile 185/192 [Astro - 240.0s (4096x3072) [G120]] — 138.4 MPx/s
+[10:37:35]   🔧 Tile 186/192 [Astro - 240.0s (4096x3072) [G120]] — 163.1 MPx/s
+[10:37:36]   🔧 Tile 187/192 [Astro - 240.0s (4096x3072) [G120]] — 160.3 MPx/s
+[10:37:36]   🔧 Tile 188/192 [Astro - 240.0s (4096x3072) [G120]] — 221.7 MPx/s
+[10:37:36]   🔧 Tile 189/192 [Astro - 240.0s (4096x3072) [G120]] — 248.6 MPx/s
+[10:37:36]   🔧 Tile 190/192 [Astro - 240.0s (4096x3072) [G120]] — 218.9 MPx/s
+[10:37:36]   🔧 Tile 191/192 [Astro - 240.0s (4096x3072) [G120]] — 242.6 MPx/s
+[10:37:36]   🔧 Tile 192/192 [Astro - 240.0s (4096x3072) [G120]] — 261.9 MPx/s
+[10:37:36] Integration timing: read wait=0.028s, upload staging=1.193s, reduction=GPU 4.749s, download/wait=0.166s
+[10:37:36] Integration complete for group 'Astro - 240.0s (4096x3072) [G120]'.
+[10:37:37] ✅ Prepass 'Astro - 240.0s (4096x3072) [G120]': 4096×3072, 40/42 frame(s) contributing (2 soft-rejected), 34.7s
+[10:37:37] 🧱 Finalizing normal integration / drizzle from prepass…
+[10:37:37] 📁 Post-align finalize from prepass: 1 group(s), 40 aligned frame(s).
+[10:37:37] 🔹 [1/1] Finalizing 'Astro - 240.0s (4096x3072) [G120]' from prepass with 40 file(s)…
+[10:37:37] 🌈 Colour channels on 'Astro - 240.0s (4096x3072) [G120]' master: fitting red and blue onto green (RGB Align EDGE)…
+[10:37:39]    Red: homography from 648 star pairs, offsets median 0.06 px, 95% 0.23 px, largest move 0.03 px
+[10:37:39]    Blue: homography from 598 star pairs, offsets median 0.06 px, 95% 0.22 px, largest move 0.04 px
+[10:37:39] 🌈 Colour channels on 'Astro - 240.0s (4096x3072) [G120]' master: aligned in 2.4 s.
+[10:37:40] ✅ Saved integrated image (original) for 'Astro - 240.0s (4096x3072) [G120]': C:\Users\wyrlyn\Desktop\tempstack\Master_Light\MasterLight_M_51_Astro_-_240s_G120_4096x3072_40stacked.fit
+[10:37:40]    ↳ Finalize from prepass done in 3.2s.
+[10:37:40] ✅ Drizzle disabled (checkbox off). Group 'Astro - 240.0s (4096x3072) [G120]' integrated image already saved.
+[10:37:40] Post-alignment complete.
+
+Prepass 'Astro - 240.0s (4096x3072) [G120]': 4096×3072, 40/42 frame(s) contributing (2 soft-rejected), 34.7s
+• Astro - 240.0s (4096x3072) [G120]: 40 stacked
+[10:37:40] Prepass 'Astro - 240.0s (4096x3072) [G120]': 4096×3072, 40/42 frame(s) contributing (2 soft-rejected), 34.7s
+• Astro - 240.0s (4096x3072) [G120]: 40 stacked
+[10:37:40] Post-alignment complete. Launching MFDeconv from prepass...
+[10:37:40] 🌟 MFDeconv star-mask reference → (none)
+[10:37:40] ⚙️ MFDeconv engine: High Octane
+[10:37:40] 🧪 MF prepass payload for 'Astro - 240.0s (4096x3072) [G120]': rejection_map=yes, group_maps=yes, seed_image=yes, any_shape=(3072, 4096), seed_shape=(3072, 4096, 3)
+[10:37:40] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-030548865_4C_c_n_r.fit tiles=192 rejected_px=718690
+[10:37:40] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-030548865_4C_c_n_r.fit rejected_px=718690 shape=(3072, 4096)
+[10:37:40] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-030948859_4C_c_n_r.fit tiles=192 rejected_px=707355
+[10:37:40] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-030948859_4C_c_n_r.fit rejected_px=707355 shape=(3072, 4096)
+[10:37:40] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-031348870_4C_c_n_r.fit tiles=192 rejected_px=691434
+[10:37:40] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-031348870_4C_c_n_r.fit rejected_px=691434 shape=(3072, 4096)
+[10:37:40] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-031748891_4C_c_n_r.fit tiles=192 rejected_px=733590
+[10:37:40] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-031748891_4C_c_n_r.fit rejected_px=733590 shape=(3072, 4096)
+[10:37:40] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-032739476_4C_c_n_r.fit tiles=192 rejected_px=637480
+[10:37:40] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-032739476_4C_c_n_r.fit rejected_px=637480 shape=(3072, 4096)
+[10:37:40] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-033139476_4C_c_n_r.fit tiles=192 rejected_px=634277
+[10:37:40] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-033139476_4C_c_n_r.fit rejected_px=634277 shape=(3072, 4096)
+[10:37:40] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-033539480_4C_c_n_r.fit tiles=192 rejected_px=540938
+[10:37:40] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-033539480_4C_c_n_r.fit rejected_px=540938 shape=(3072, 4096)
+[10:37:40] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-033939485_4C_c_n_r.fit tiles=192 rejected_px=532376
+[10:37:40] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-033939485_4C_c_n_r.fit rejected_px=532376 shape=(3072, 4096)
+[10:37:40] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-034927058_4C_c_n_r.fit tiles=192 rejected_px=612357
+[10:37:40] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-034927058_4C_c_n_r.fit rejected_px=612357 shape=(3072, 4096)
+[10:37:40] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-035327052_4C_c_n_r.fit tiles=192 rejected_px=596705
+[10:37:40] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-035327052_4C_c_n_r.fit rejected_px=596705 shape=(3072, 4096)
+[10:37:40] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-035727056_4C_c_n_r.fit tiles=192 rejected_px=586082
+[10:37:40] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-035727056_4C_c_n_r.fit rejected_px=586082 shape=(3072, 4096)
+[10:37:40] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-040127058_4C_c_n_r.fit tiles=192 rejected_px=568067
+[10:37:40] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-040127058_4C_c_n_r.fit rejected_px=568067 shape=(3072, 4096)
+[10:37:40] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-040709710_4C_c_n_r.fit tiles=192 rejected_px=329459
+[10:37:40] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-040709710_4C_c_n_r.fit rejected_px=329459 shape=(3072, 4096)
+[10:37:40] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-041109698_4C_c_n_r.fit tiles=192 rejected_px=241293
+[10:37:40] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-041109698_4C_c_n_r.fit rejected_px=241293 shape=(3072, 4096)
+[10:37:40] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-041509700_4C_c_n_r.fit tiles=192 rejected_px=218815
+[10:37:41] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-041509700_4C_c_n_r.fit rejected_px=218815 shape=(3072, 4096)
+[10:37:41] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-041909706_4C_c_n_r.fit tiles=192 rejected_px=246248
+[10:37:41] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-041909706_4C_c_n_r.fit rejected_px=246248 shape=(3072, 4096)
+[10:37:41] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-042451191_4C_c_n_r.fit tiles=192 rejected_px=639194
+[10:37:41] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-042451191_4C_c_n_r.fit rejected_px=639194 shape=(3072, 4096)
+[10:37:41] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-042851194_4C_c_n_r.fit tiles=192 rejected_px=590030
+[10:37:41] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-042851194_4C_c_n_r.fit rejected_px=590030 shape=(3072, 4096)
+[10:37:41] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-043251201_4C_c_n_r.fit tiles=192 rejected_px=615515
+[10:37:41] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-043251201_4C_c_n_r.fit rejected_px=615515 shape=(3072, 4096)
+[10:37:41] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-043651210_4C_c_n_r.fit tiles=192 rejected_px=627905
+[10:37:41] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-043651210_4C_c_n_r.fit rejected_px=627905 shape=(3072, 4096)
+[10:37:41] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-044227113_4C_c_n_r.fit tiles=192 rejected_px=434936
+[10:37:41] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-044227113_4C_c_n_r.fit rejected_px=434936 shape=(3072, 4096)
+[10:37:41] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-044627099_4C_c_n_r.fit tiles=192 rejected_px=423845
+[10:37:41] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-044627099_4C_c_n_r.fit rejected_px=423845 shape=(3072, 4096)
+[10:37:41] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-045027103_4C_c_n_r.fit tiles=192 rejected_px=499349
+[10:37:41] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-045027103_4C_c_n_r.fit rejected_px=499349 shape=(3072, 4096)
+[10:37:41] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-050413722_5C_c_n_r.fit tiles=192 rejected_px=656118
+[10:37:41] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-050413722_5C_c_n_r.fit rejected_px=656118 shape=(3072, 4096)
+[10:37:41] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-050813714_5C_c_n_r.fit tiles=192 rejected_px=568832
+[10:37:41] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-050813714_5C_c_n_r.fit rejected_px=568832 shape=(3072, 4096)
+[10:37:41] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-051213717_5C_c_n_r.fit tiles=192 rejected_px=689563
+[10:37:41] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-051213717_5C_c_n_r.fit rejected_px=689563 shape=(3072, 4096)
+[10:37:41] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-051613721_5C_c_n_r.fit tiles=192 rejected_px=693862
+[10:37:41] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-051613721_5C_c_n_r.fit rejected_px=693862 shape=(3072, 4096)
+[10:37:41] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-052149641_5C_c_n_r.fit tiles=192 rejected_px=888020
+[10:37:41] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-052149641_5C_c_n_r.fit rejected_px=888020 shape=(3072, 4096)
+[10:37:41] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-052549650_5C_c_n_r.fit tiles=192 rejected_px=875478
+[10:37:41] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-052549650_5C_c_n_r.fit rejected_px=875478 shape=(3072, 4096)
+[10:37:41] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-052949654_5C_c_n_r.fit tiles=192 rejected_px=790418
+[10:37:41] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-052949654_5C_c_n_r.fit rejected_px=790418 shape=(3072, 4096)
+[10:37:41] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-053349663_5C_c_n_r.fit tiles=192 rejected_px=849618
+[10:37:41] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-053349663_5C_c_n_r.fit rejected_px=849618 shape=(3072, 4096)
+[10:37:41] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-053924775_5C_c_n_r.fit tiles=192 rejected_px=556087
+[10:37:41] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-053924775_5C_c_n_r.fit rejected_px=556087 shape=(3072, 4096)
+[10:37:42] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-054324760_5C_c_n_r.fit tiles=192 rejected_px=612424
+[10:37:42] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-054324760_5C_c_n_r.fit rejected_px=612424 shape=(3072, 4096)
+[10:37:42] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-054724764_5C_c_n_r.fit tiles=192 rejected_px=576091
+[10:37:42] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-054724764_5C_c_n_r.fit rejected_px=576091 shape=(3072, 4096)
+[10:37:42] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-055124773_5C_c_n_r.fit tiles=192 rejected_px=611146
+[10:37:42] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-055124773_5C_c_n_r.fit rejected_px=611146 shape=(3072, 4096)
+[10:37:42] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-060103731_5C_c_n_r.fit tiles=192 rejected_px=889471
+[10:37:42] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-060103731_5C_c_n_r.fit rejected_px=889471 shape=(3072, 4096)
+[10:37:42] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-060903737_5C_c_n_r.fit tiles=192 rejected_px=1109984
+[10:37:42] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-060903737_5C_c_n_r.fit rejected_px=1109984 shape=(3072, 4096)
+[10:37:42] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-061440261_5C_c_n_r.fit tiles=192 rejected_px=1102693
+[10:37:42] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-061440261_5C_c_n_r.fit rejected_px=1102693 shape=(3072, 4096)
+[10:37:42] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-061840254_5C_c_n_r.fit tiles=192 rejected_px=1099653
+[10:37:42] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-061840254_5C_c_n_r.fit rejected_px=1099653 shape=(3072, 4096)
+[10:37:42] MFDeconv tile mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-062240253_5C_c_n_r.fit tiles=192 rejected_px=1177456
+[10:37:42] MFDeconv rejection mask: 7fdd72_d509fd_M 51_240s120_Astro_20261216-062240253_5C_c_n_r.fit rejected_px=1177456 shape=(3072, 4096)
+[10:37:42] MFDeconv rejection masks: built 40 mask(s), total_rejected_px=26172854
+[10:37:42] MFDeconv prepass payload: rejection_map=yes, group_maps=yes, usable_masks=yes
+[10:37:42] MFDeconv rejection strength=0.500
+[10:37:42] MFDeconv: loading 40 aligned frames…
+[10:38:01] PyTorch CUDA available: True | device=NVIDIA GeForce RTX 3070 Laptop GPU
+[10:38:01] PyTorch 2.11.0+cu130 backend: CUDA
+[10:38:01] Precision: cudnn.allow_tf32=False | matmul.allow_tf32=False | benchmark=False
+[10:38:01] MFDeconv: rejection_strength=0.500
+[10:38:16] MFDeconv: Building median seed…
+[10:38:16] MFDeconv: median seed on the GPU (cuda), 5 band(s) of 681 rows, 40 frames
+[10:38:37] MFDeconv: PSF stars from the seed (GPU): 320 of 1243 detections, FWHM≈4.62px, b/a≥0.80
+[10:38:37] MFDeconv: seed PSF FWHM≈4.70px → kernel 11×11 for all frames
+[10:38:37] MFDeconv: seed halo from 198 stars: 5% of a star's light beyond r=9px, 1.5% beyond 20px → kernel radius 87px
+[10:38:43] MFDeconv: per-frame PSFs from 80 stars (median), 0 frame(s) on the fallback
+[10:38:43] MFDeconv: PSF1: ksize=175 | FWHM≈9.82/9.75/9.82px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF2: ksize=175 | FWHM≈9.58/9.50/9.60px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF3: ksize=175 | FWHM≈9.44/9.32/9.44px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF4: ksize=175 | FWHM≈9.45/9.35/9.47px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF5: ksize=175 | FWHM≈9.47/9.33/9.47px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF6: ksize=175 | FWHM≈9.47/9.33/9.49px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF7: ksize=175 | FWHM≈9.39/9.25/9.42px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF8: ksize=175 | FWHM≈9.39/9.19/9.38px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF9: ksize=175 | FWHM≈9.35/9.14/9.32px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF10: ksize=175 | FWHM≈9.26/9.03/9.26px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF11: ksize=175 | FWHM≈9.26/8.97/9.23px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF12: ksize=175 | FWHM≈9.29/8.95/9.19px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF13: ksize=175 | FWHM≈9.17/8.83/9.11px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF14: ksize=175 | FWHM≈9.33/9.11/9.29px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF15: ksize=175 | FWHM≈9.39/9.20/9.41px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF16: ksize=175 | FWHM≈9.30/9.07/9.28px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF17: ksize=175 | FWHM≈9.99/9.98/10.01px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF18: ksize=175 | FWHM≈9.60/9.51/9.61px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF19: ksize=175 | FWHM≈9.54/9.44/9.56px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF20: ksize=175 | FWHM≈9.61/9.52/9.63px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF21: ksize=175 | FWHM≈9.52/9.42/9.56px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF22: ksize=175 | FWHM≈9.54/9.42/9.57px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF23: ksize=175 | FWHM≈9.35/9.10/9.35px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF24: ksize=175 | FWHM≈9.67/9.58/9.68px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF25: ksize=175 | FWHM≈9.47/9.34/9.47px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF26: ksize=175 | FWHM≈9.34/9.11/9.31px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF27: ksize=175 | FWHM≈9.36/9.13/9.33px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF28: ksize=175 | FWHM≈9.32/9.04/9.28px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF29: ksize=175 | FWHM≈9.29/8.98/9.22px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF30: ksize=175 | FWHM≈9.33/9.03/9.24px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF31: ksize=175 | FWHM≈9.29/9.04/9.25px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF32: ksize=175 | FWHM≈9.34/9.12/9.29px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF33: ksize=175 | FWHM≈9.20/8.95/9.19px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF34: ksize=175 | FWHM≈9.26/9.01/9.25px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF35: ksize=175 | FWHM≈9.36/9.15/9.33px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF36: ksize=175 | FWHM≈9.94/9.89/9.97px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF37: ksize=175 | FWHM≈10.07/10.04/10.10px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF38: ksize=175 | FWHM≈9.77/9.71/9.78px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF39: ksize=175 | FWHM≈9.60/9.51/9.62px (R/G/B) | stars=80
+[10:38:43] MFDeconv: PSF40: ksize=175 | FWHM≈9.48/9.37/9.52px (R/G/B) | stars=80
+[10:38:47] Star mask: thresh=4 | detected=1429 | kept=1429 | drawn=1429 | keep_floor=0.1
+[10:38:47] MFDeconv: one star mask from the seed, shared by all frames
+[10:38:47] MFDeconv: Super-resolution r=2 with σ=1.1 — solving SR PSFs…
+[10:38:49]   SR-PSF1: native 175 → 351 (sum=3.000000)
+[10:38:50]   SR-PSF2: native 175 → 351 (sum=2.999999)
+[10:38:51]   SR-PSF3: native 175 → 351 (sum=3.000000)
+[10:38:52]   SR-PSF4: native 175 → 351 (sum=3.000000)
+[10:38:53]   SR-PSF5: native 175 → 351 (sum=3.000000)
+[10:38:53]   SR-PSF6: native 175 → 351 (sum=3.000000)
+[10:38:54]   SR-PSF7: native 175 → 351 (sum=3.000000)
+[10:38:55]   SR-PSF8: native 175 → 351 (sum=3.000000)
+[10:38:56]   SR-PSF9: native 175 → 351 (sum=3.000000)
+[10:38:58]   SR-PSF10: native 175 → 351 (sum=3.000000)
+[10:38:59]   SR-PSF11: native 175 → 351 (sum=3.000000)
+[10:39:00]   SR-PSF12: native 175 → 351 (sum=3.000000)
+[10:39:01]   SR-PSF13: native 175 → 351 (sum=3.000000)
+[10:39:02]   SR-PSF14: native 175 → 351 (sum=3.000000)
+[10:39:03]   SR-PSF15: native 175 → 351 (sum=3.000001)
+[10:39:05]   SR-PSF16: native 175 → 351 (sum=3.000000)
+[10:39:06]   SR-PSF17: native 175 → 351 (sum=3.000000)
+[10:39:07]   SR-PSF18: native 175 → 351 (sum=3.000000)
+[10:39:08]   SR-PSF19: native 175 → 351 (sum=3.000000)
+[10:39:09]   SR-PSF20: native 175 → 351 (sum=3.000000)
+[10:39:10]   SR-PSF21: native 175 → 351 (sum=3.000000)
+[10:39:11]   SR-PSF22: native 175 → 351 (sum=3.000000)
+[10:39:12]   SR-PSF23: native 175 → 351 (sum=3.000000)
+[10:39:13]   SR-PSF24: native 175 → 351 (sum=3.000000)
+[10:39:13]   SR-PSF25: native 175 → 351 (sum=3.000000)
+[10:39:15]   SR-PSF26: native 175 → 351 (sum=3.000000)
+[10:39:16]   SR-PSF27: native 175 → 351 (sum=3.000000)
+[10:39:17]   SR-PSF28: native 175 → 351 (sum=3.000000)
+[10:39:18]   SR-PSF29: native 175 → 351 (sum=3.000000)
+[10:39:19]   SR-PSF30: native 175 → 351 (sum=3.000000)
+[10:39:20]   SR-PSF31: native 175 → 351 (sum=3.000000)
+[10:39:21]   SR-PSF32: native 175 → 351 (sum=3.000000)
+[10:39:23]   SR-PSF33: native 175 → 351 (sum=3.000000)
+[10:39:24]   SR-PSF34: native 175 → 351 (sum=3.000000)
+[10:39:25]   SR-PSF35: native 175 → 351 (sum=3.000000)
+[10:39:26]   SR-PSF36: native 175 → 351 (sum=3.000000)
+[10:39:27]   SR-PSF37: native 175 → 351 (sum=3.000000)
+[10:39:28]   SR-PSF38: native 175 → 351 (sum=3.000000)
+[10:39:29]   SR-PSF39: native 175 → 351 (sum=3.000000)
+[10:39:31]   SR-PSF40: native 175 → 351 (sum=3.000000)
+[10:39:39] MFDeconv: variance from the seed model: shot coefficient median 0.000125, sky rms median 0.000668
+[10:39:55] MFDeconv: running soft rejection solve (rejected samples at weight 0.50).
+[10:39:56] MFDeconv masks (soft): 40 frames, mean weight 0.830..0.879 (median 0.853)
+[10:39:57] MFDeconv: Calculating Backgrounds and MADs… (soft_rejection)
+[10:39:57] MFDeconv: color_mode=PerChannel, huber_delta=-0.8 (bg RMS~0.000681) [soft_rejection]
+[10:39:57] Computing FFTs and Allocating Scratch… (soft_rejection)
+[10:40:34] MFDeconv: 351x351 kernels: FFT 2206 ms vs direct 104984 ms per frame -> FFT
+[10:40:35] MFDeconv: stop regions: stars 13% (3 iteration(s)), shadows 86% (stop 3e-04), highlights 1% (stop 3e-05)
+[10:40:35] Starting First Multiplicative Iteration… (soft_rejection)
+[10:40:35] MFDeconv early-stop config: tol_upd_floor=0.0002, tol_rel_floor=0.0005, early_frac=0.4, ema_alpha=0.5, patience=2, min_iters=3
+[10:40:35] Iter 1/20 — frame 1/40 (soft_rejection, SR spatial)
+[10:41:03] Iter 1/20 — frame 9/40 (soft_rejection, SR spatial)
+[10:41:31] ❌ MFDeconv failed for 'Astro - 240.0s (4096x3072) [G120]': MF deconvolution failed: CUDA out of memory. Tried to allocate 1.68 GiB. GPU 0 has a total capacity of 8.00 GiB of which 0 bytes is free. Of the allocated memory 9.01 GiB is allocated by PyTorch, and 3.74 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+[10:41:33] ⚠️ MFDeconv finished with failures:
+Astro - 240.0s (4096x3072) [G120]: MF deconvolution failed: CUDA out of memory. Tried to allocate 1.68 GiB. GPU 0 has a total capacity of 8.00 GiB of which 0 bytes is free. Of the allocated memory 9.01 GiB is allocated by PyTorch, and 3.74 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+[10:41:33] 📋 Stacking Summary
+Acquisition Summary
+────────────────────────────────
+
+Target(s):          M 51
+Nights of data:     1  (2026-12-15)
+Total frames:       40
+Total integration:  2h 40m 00s
+
+── By filter ──
+  Astro    40 frames,    2h 40m 00s   (40 × 240s)
+
+── By night ──
+  2026-12-15:    40 frames,    2h 40m 00s   (Astro ×40)
+
+📋 End of Stacking Summary
+[10:41:36] 🧹 Releasing previous set runtime buffers, 1 rejection map(s) (background).
+[10:41:36] ⏹ Multi-set run halted: MFDeconv did not complete for a set
+
+# Log closed: 2027-01-01T10:43:54.219619
